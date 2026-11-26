@@ -3,6 +3,7 @@
 - `design-system/` — design system vivo (`Design System.html`, tokens, componentes React de referencia). Dirección de producción: **Cálida**. Marca v2 (rebrand, ver sección abajo): lockup horizontal positivo/negativo, sin versión monocromática.
 - `site/` — sitio de producción: **Astro** (estático) + **Sanity** (CMS) + **Cloudflare Pages** (hosting), mismo stack que `sombrero-rosa-site`.
 - `functions/` — Cloudflare Pages Functions (API serverless), en la raíz del repo (Root directory del proyecto de Pages quedó vacío/`/`).
+- `tarjeta-digital/` — herramienta de mantenimiento (`build.py`) de las tarjetas virtuales en `/tarjeta/` y `/tarjeta/patricia-ramirez/`. Lo que se sirve vive en `site/public/tarjeta/`; ver `tarjeta-digital/README-desarrollo.md`.
 
 ## Páginas migradas desde crecerpsicologia.com.ar
 
